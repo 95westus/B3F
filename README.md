@@ -15,6 +15,26 @@ EDU support. Its code was written with AI under human direction.
 
 I hope it proves useful to others with these boards.
 
+## A starting point on the board
+
+Many board workflows I have encountered depend heavily on a host
+computer. A host was used to develop B3F too, but its boot and recovery
+foundation lives on the SXB itself.
+
+B3F lets you choose among up to three installed, compatible WDCMONv2
+images[^monitor-choices], or retain one monitor bank and use the others as
+a canvas for your own programs. Some of the paint is already supplied:
+a recovery console, RAM loader, console I/O, and callable ROM services.
+
+A terminal is still needed for interaction; a host computer can provide
+that terminal and transfer programs. The 4 KiB Foundation includes no
+resident editor or assembler.
+
+[^monitor-choices]: Images in B0, B1, and B2 run one at a time and share RAM
+    and peripherals. B3F does not preserve independent session state. The
+    supplied migrator can preserve one monitor copy in B0; additional
+    images need separate installation. WDCMONv2 code is not included.
+
 ## Frozen and tested
 
 B3F **g30 / BASE1**, version **0.3.1**, has been frozen since
