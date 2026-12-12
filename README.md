@@ -1,9 +1,16 @@
 # B3F
 
-B3F is a standalone boot and recovery foundation for the W65C02SXB and
-W65C816SXB, with or without the matching EDU. It occupies one 4 KiB flash
-sector: **B3:F**, CPU addresses **`$F000-$FFFF`**. The 65C816 runs B3F in
-emulation mode.
+**Connect a terminal. Use your W65C02SXB or W65C816SXB.**
+
+B3F gives your SXB an onboard starting point for booting, recovery, and
+experimenting with your own programs.
+
+## Overview
+
+B3F is a standalone boot and recovery foundation for W65C02SXB (65C02)
+and W65C816SXB (65C816) boards in the 6502 family, with or without the
+matching EDU. It occupies one 4 KiB flash sector: **B3:F**, CPU addresses
+**`$F000-$FFFF`**. The 65C816 runs B3F in emulation mode.
 
 This release contains the frozen B3F foundation and a RAM-based installer.
 Other optional components remain outside this release.
