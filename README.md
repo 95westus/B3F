@@ -119,6 +119,14 @@ handlers, bare-SXB chip-select animations and EDU buzzer calls.
 **Onboard assembler:** in development and testing. The standalone version
 runs on B3F without other installed extensions. Not included in this release.
 
+**Flash layout:** B3F occupies **B3:F**. ASM runs in RAM and may be stored
+across other assigned flash sectors (`Bx:y`). Allocating space per firmware
+image can leave unused gaps: the "Swiss cheese" effect.
+
+**Longer-term ideas:** tighter packing, compaction, compression, dynamic
+loading and linking, discovery, catalogs, and WTOR services. These would be
+optional layers above B3F, with no committed schedule.
+
 ## Build and license
 
 Use Python 3.11+ and separately installed `WDC02AS` / `WDCLN` on `PATH`:
