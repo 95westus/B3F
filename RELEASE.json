@@ -71,8 +71,8 @@
       "sha256": "61da33cb4606a9b143f1cd2f5921f312ad6a670b7cd66aca31963c2430faccf8"
     },
     "README.md": {
-      "bytes": 6004,
-      "sha256": "206fcac79579da6d7067830251a1c86f9db2666cec2997b7e065726167751335"
+      "bytes": 6224,
+      "sha256": "1280d245ac747996edcbe261c2a621d1d4d73fe3db9ed9e9d9008d1ea0bef835"
     },
     "src/core/boot-banner.inc": {
       "bytes": 56,

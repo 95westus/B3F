@@ -8,6 +8,13 @@ emulation mode.
 This release contains the frozen B3F foundation and a RAM-based installer.
 Other optional components remain outside this release.
 
+## Authorship and purpose
+
+B3F was designed by a human for general use on SXB boards, with optional
+EDU support. Its code was written with AI under human direction.
+
+I hope it proves useful to others with these boards.
+
 ## Frozen and tested
 
 B3F **g30 / BASE1**, version **0.3.1**, has been frozen since
