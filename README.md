@@ -1,6 +1,6 @@
 # B3F
 
-**Connect a terminal. Use your W65C02SXB or W65C816SXB.**
+**Connect a terminal. Start using your W65C02SXB or W65C816SXB immediately.**
 
 B3F gives your SXB an onboard starting point for booting, recovery, and
 experimenting with your own programs.
