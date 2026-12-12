@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "project": "B3F",
+  "version": "0.3.1",
+  "generation": "g30",
+  "scope": "B3:F Foundation and RAM migration installer only",
+  "foundation": {
+    "bytes": 4096,
+    "physical_chip_address": "0x1F000",
+    "cpu_window": "B3:$F000-$FFFF",
+    "sha256": "e11bb79d226429a99668c7299144527d2a0dd9e4c5059174ff3d285d20513988"
+  },
+  "migrator": {
+    "load_address": "0x2000",
+    "65c02_entry": "0x2000",
+    "65c816_entry": "0x2010",
+    "sha256": "26146d5956e8b1a57509b70ba0e0e0d89398953a03139f77679815108ec384fe"
+  },
+  "verification": {
+    "foundation": {
+      "bytes": 4096,
+      "sha256": "e11bb79d226429a99668c7299144527d2a0dd9e4c5059174ff3d285d20513988",
+      "source_files_verified": 24,
+      "exact_frozen_rebuild": true
+    },
+    "migrator_models": {
+      "status": "passed",
+      "tests_run": 9,
+      "cpu_models": [
+        "W65C02S",
+        "W65C816 emulation",
+        "W65C816 native entry"
+      ],
+      "artifact_sha256": "26146d5956e8b1a57509b70ba0e0e0d89398953a03139f77679815108ec384fe",
+      "hardware_qualified": false
+    },
+    "vendor_files_distributed": false,
+    "private_git_history_included": false
+  },
+  "files": {
+    ".gitattributes": {
+      "bytes": 32,
+      "sha256": "e80394fcd8cc3f0407a92378816fa5c9a4e67d4ca31310dc94058d50f1693757"
+    },
+    ".gitignore": {
+      "bytes": 130,
+      "sha256": "4b0b419a94db48cdf91a57e8c129477170fef93bfc19732ad637c02819db0a71"
+    },
+    "B3F-MIGRATE-816.s19": {
+      "bytes": 28848,
+      "sha256": "1608972fa038939f24a308d8f86541f5e5c7610aa9430ce16d88988789ceb844"
+    },
+    "B3F-MIGRATE.bin": {
+      "bytes": 12288,
+      "sha256": "26146d5956e8b1a57509b70ba0e0e0d89398953a03139f77679815108ec384fe"
+    },
+    "B3F-MIGRATE.s19": {
+      "bytes": 28848,
+      "sha256": "24865b86c0875231961919113c8d13f0cf9137e25ec15c87b1e8eed22bc279ce"
+    },
+    "B3F.bin": {
+      "bytes": 4096,
+      "sha256": "e11bb79d226429a99668c7299144527d2a0dd9e4c5059174ff3d285d20513988"
+    },
+    "B3F_RELEASE.json": {
+      "bytes": 3277,
+      "sha256": "206c13163e666d40562b0790ea7507366a5b9ef5e3ff8196641a3bf8efe45186"
+    },
+    "LICENSE": {
+      "bytes": 1074,
+      "sha256": "61da33cb4606a9b143f1cd2f5921f312ad6a670b7cd66aca31963c2430faccf8"
+    },
+    "README.md": {
+      "bytes": 6004,
+      "sha256": "206fcac79579da6d7067830251a1c86f9db2666cec2997b7e065726167751335"
+    },
+    "src/core/boot-banner.inc": {
+      "bytes": 56,
+      "sha256": "fcbbcf3083e6c27767bb9162980a8fcd77b739d710dbaf62bfed452fc3d0e7a4"
+    },
+    "src/core/boot-identity.inc": {
+      "bytes": 272,
+      "sha256": "d443218ef95ea156f5672ba9902764dc03c3feb3a7bb7c16ae42eda0fdcb8a55"
+    },
+    "src/core/boot-log.inc": {
+      "bytes": 459,
+      "sha256": "df763253e1dbd92de95e060530dc4dd5824d22f295b574d04310df373f9ba50b"
+    },
+    "src/core/boot-symbols.inc": {
+      "bytes": 1233,
+      "sha256": "a4e7d82d95d85a7dfc7bf30c9708f2573d9b372353dfdf8a446290046e1ac311"
+    },
+    "src/core/flash-vectors.asm": {
+      "bytes": 574,
+      "sha256": "4a0f0619573f338c5c46dcac6f39f45ae93246f1cc583712150044993033e32e"
+    },
+    "src/core/prototype-console.inc": {
+      "bytes": 3035,
+      "sha256": "272d3813a3c4b5895cc55c14d7bfbe0e0e107eb253ba2e139e4651e695a0e164"
+    },
+    "src/core/rtcc-min.inc": {
+      "bytes": 3761,
+      "sha256": "c192a6139278c563f4163930cafedc5551b9359cc91995ad6f1015a30fcbb16e"
+    },
+    "src/core/sc-map-core.inc": {
+      "bytes": 6798,
+      "sha256": "500759bf052f6a6142f479d89a92a388ab37c1e882d1b22deef883372d8ec47c"
+    },
+    "src/core/sc-map-state.inc": {
+      "bytes": 459,
+      "sha256": "51df1ba75e70879908ef737226a7e043fc8c0effe676ef7e6fbdbe36379fc7af"
+    },
+    "src/core/str8n-v2-boot.asm": {
+      "bytes": 28335,
+      "sha256": "c22095f67bc3bdf2c2cd428efef948a6cfe05b2a183e472c0ebaea60ff8329a6"
+    },
+    "src/core/str8n-v2-eq.inc": {
+      "bytes": 45,
+      "sha256": "a84eb0c8c638b36d8d25c4d4b384b5e298346fca97bab73f37717f3ae8478af4"
+    },
+    "src/core/str8n-v2-flash-worker.inc": {
+      "bytes": 3977,
+      "sha256": "42215a954cad621418a2474216043bbd068354d569bc4654a8e2b81a6afdc1b1"
+    },
+    "src/core/str8n-v2-public.inc": {
+      "bytes": 49,
+      "sha256": "63eb0928dc7bbcfffd085f1b566ea2e08f44a04b4321c2696121d4d8fa319ad7"
+    },
+    "src/core/str8n-v2-ram-console.inc": {
+      "bytes": 5532,
+      "sha256": "40ca25af577f51925224e734a6e1f4b6803f45ba4dda892cce83c997259720fd"
+    },
+    "src/core/str8n-v2-vectors.asm": {
+      "bytes": 6705,
+      "sha256": "bbf7c7d8a4aa6595b2e9069df0fa69f5262ab6b447ef044d39eb08153d147be1"
+    },
+    "src/core/str8n-v2-worker.asm": {
+      "bytes": 8235,
+      "sha256": "19c413105ad14648740545f01429602482afa817fb686e2270bd599b4b4eac7e"
+    },
+    "src/core/vectors-image.inc": {
+      "bytes": 836,
+      "sha256": "2a9613658fc1a6a0bbbb179c65755cb0f99e040ca3e532d2cd865b68f629e5dc"
+    },
+    "src/core/vectors-symbols.inc": {
+      "bytes": 2373,
+      "sha256": "1157f20377e57be61eb9ca1af0182c88fbd16658ce54a55ea60970c95a285285"
+    },
+    "src/core/worker-copy.inc": {
+      "bytes": 392,
+      "sha256": "f6a2a6a557f952d8f64d6760bf635266ebd393d54c2801a0256d50343a9aaf53"
+    },
+    "src/core/worker-image.inc": {
+      "bytes": 3960,
+      "sha256": "2313091fd4c211b5ba311886da783b7ca00b223d7a58137d1dc55d528ffe99b8"
+    },
+    "src/core/worker-public-symbols.inc": {
+      "bytes": 1036,
+      "sha256": "1f20962502b28789c3249301a041c4c7fdd020c0321b787967d4cd9d837ab01d"
+    },
+    "src/include/b3f-layout.inc": {
+      "bytes": 525,
+      "sha256": "442d578789e6c7967b48646d75227565dfb66b0319613a9003fb2e85e1f31816"
+    },
+    "src/include/str8n-v2-eq.inc": {
+      "bytes": 4131,
+      "sha256": "358c4298ef47d5b6bef7093562844979efb51fd7285f2f6a4be1b35a21c5db5f"
+    },
+    "src/include/str8n-v2-public.inc": {
+      "bytes": 13045,
+      "sha256": "215e493e5146294f98cd7c958df96f17a89d36b51913f135d830513db54b9a4d"
+    },
+    "src/migration/b3f-migrate.asm": {
+      "bytes": 13130,
+      "sha256": "02080f6444a43a2a0b0f3eeb41f1c20b62b43d028b690763ade5297cf7579642"
+    },
+    "tools/build_migrator.py": {
+      "bytes": 4769,
+      "sha256": "fc7d64a9235395d7bd39bec95264f050e40675ce10fb538fd45e5eaec6793ee6"
+    },
+    "tools/foundation_build.py": {
+      "bytes": 7992,
+      "sha256": "3089426af419fad25ee8e2ebc1388f7308d292a8bf4676191575dcc86354f67a"
+    },
+    "tools/release_b3f.py": {
+      "bytes": 9698,
+      "sha256": "18c8fa90845a413c1b010c5741c8b257cc4e8e3a4a86c4d0c19b8e0ab2ea128f"
+    }
+  }
+}

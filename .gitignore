@@ -1,0 +1,15 @@
+/build/
+/private/
+/backups/
+/readbacks/
+__pycache__/
+*.pyc
+*.lst
+*.map
+*.sym
+*.obj
+*.dump
+*.rom
+*.bin
+!/B3F.bin
+!/B3F-MIGRATE.bin

@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "project": "B3F",
+  "version": "0.3.1",
+  "generation": "g30",
+  "frozen_since_utc": "2026-11-19T01:07:39Z",
+  "scope": "Standalone B3:F Foundation; no additional flash components",
+  "bytes": 4096,
+  "sha256": "e11bb79d226429a99668c7299144527d2a0dd9e4c5059174ff3d285d20513988",
+  "programmer_address": "0x1F000",
+  "cpu_window": "B3:$F000-$FFFF",
+  "startup_banner": "\r\nThis is B3F.\r\n261119.010739Z\r\n",
+  "sources": {
+    "src/core/boot-banner.inc": "fcbbcf3083e6c27767bb9162980a8fcd77b739d710dbaf62bfed452fc3d0e7a4",
+    "src/core/boot-identity.inc": "d443218ef95ea156f5672ba9902764dc03c3feb3a7bb7c16ae42eda0fdcb8a55",
+    "src/core/boot-log.inc": "df763253e1dbd92de95e060530dc4dd5824d22f295b574d04310df373f9ba50b",
+    "src/core/boot-symbols.inc": "a4e7d82d95d85a7dfc7bf30c9708f2573d9b372353dfdf8a446290046e1ac311",
+    "src/core/flash-vectors.asm": "4a0f0619573f338c5c46dcac6f39f45ae93246f1cc583712150044993033e32e",
+    "src/core/prototype-console.inc": "272d3813a3c4b5895cc55c14d7bfbe0e0e107eb253ba2e139e4651e695a0e164",
+    "src/core/rtcc-min.inc": "c192a6139278c563f4163930cafedc5551b9359cc91995ad6f1015a30fcbb16e",
+    "src/core/sc-map-core.inc": "500759bf052f6a6142f479d89a92a388ab37c1e882d1b22deef883372d8ec47c",
+    "src/core/sc-map-state.inc": "51df1ba75e70879908ef737226a7e043fc8c0effe676ef7e6fbdbe36379fc7af",
+    "src/core/str8n-v2-boot.asm": "c22095f67bc3bdf2c2cd428efef948a6cfe05b2a183e472c0ebaea60ff8329a6",
+    "src/core/str8n-v2-eq.inc": "a84eb0c8c638b36d8d25c4d4b384b5e298346fca97bab73f37717f3ae8478af4",
+    "src/core/str8n-v2-flash-worker.inc": "42215a954cad621418a2474216043bbd068354d569bc4654a8e2b81a6afdc1b1",
+    "src/core/str8n-v2-public.inc": "63eb0928dc7bbcfffd085f1b566ea2e08f44a04b4321c2696121d4d8fa319ad7",
+    "src/core/str8n-v2-ram-console.inc": "40ca25af577f51925224e734a6e1f4b6803f45ba4dda892cce83c997259720fd",
+    "src/core/str8n-v2-vectors.asm": "bbf7c7d8a4aa6595b2e9069df0fa69f5262ab6b447ef044d39eb08153d147be1",
+    "src/core/str8n-v2-worker.asm": "19c413105ad14648740545f01429602482afa817fb686e2270bd599b4b4eac7e",
+    "src/core/vectors-image.inc": "2a9613658fc1a6a0bbbb179c65755cb0f99e040ca3e532d2cd865b68f629e5dc",
+    "src/core/vectors-symbols.inc": "1157f20377e57be61eb9ca1af0182c88fbd16658ce54a55ea60970c95a285285",
+    "src/core/worker-copy.inc": "f6a2a6a557f952d8f64d6760bf635266ebd393d54c2801a0256d50343a9aaf53",
+    "src/core/worker-image.inc": "2313091fd4c211b5ba311886da783b7ca00b223d7a58137d1dc55d528ffe99b8",
+    "src/core/worker-public-symbols.inc": "1f20962502b28789c3249301a041c4c7fdd020c0321b787967d4cd9d837ab01d",
+    "src/include/b3f-layout.inc": "442d578789e6c7967b48646d75227565dfb66b0319613a9003fb2e85e1f31816",
+    "src/include/str8n-v2-eq.inc": "358c4298ef47d5b6bef7093562844979efb51fd7285f2f6a4be1b35a21c5db5f",
+    "src/include/str8n-v2-public.inc": "215e493e5146294f98cd7c958df96f17a89d36b51913f135d830513db54b9a4d"
+  },
+  "qualification": {
+    "foundation_cpu_models": [
+      "W65C02S",
+      "W65C816 emulation"
+    ],
+    "foundation_hardware": [
+      "W65C02S SXB",
+      "W65C816 SXB with EDU"
+    ],
+    "evidence": "Frozen g30 boot and exact-sector flash-readback qualification recorded during November-December 2026.",
+    "ram_migrator_hardware_qualified": false
+  }
+}
