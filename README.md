@@ -41,6 +41,12 @@ has no resident editor or assembler.
 has been tested in both CPU models and on physical 65C02 and 65C816 boards.
 Later readbacks, including 2026-12-07, match the frozen image.
 
+**ACIA serial input and output have never been hardware checked.** This
+includes ACIA console selection (`C2` / `C3`) and direct ACIA byte I/O.
+The physical-board testing above does not qualify either ACIA receive or
+transmit; CPU-model tests do not establish electrical or timing behavior.
+ACIA hardware qualification remains pending.
+
 **RAM migrator:** CPU-model tested. Physical factory migration and launch
 of a preserved WDCMONv2 copy still await hardware qualification.
 
@@ -102,6 +108,9 @@ without a usable boot record, B3F defaults to recovery. Enter redisplays `B3F>`.
 | `C1` / `C2` / `C3` | USB / ACIA / both |
 | `J0` / `J1` / `J2` | Follow the B0 / B1 / B2 reset vector |
 | `RTCC PROBE` | Read EDU RTC oscillator and power-fail status |
+
+ACIA (`C2` / `C3`) is hardware-unvalidated; use USB/FT245 for the
+hardware-tested console path.
 
 For uploads, wait for `SEND BIN`, then send raw data. The range is
 **`$0200-$64FF`**; execution starts after about three seconds of silence.
