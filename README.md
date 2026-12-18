@@ -41,11 +41,14 @@ has no resident editor or assembler.
 has been tested in both CPU models and on physical 65C02 and 65C816 boards.
 Later readbacks, including 2026-12-07, match the frozen image.
 
-**ACIA serial input and output have never been hardware checked.** This
-includes ACIA console selection (`C2` / `C3`) and direct ACIA byte I/O.
-The physical-board testing above does not qualify either ACIA receive or
-transmit; CPU-model tests do not establish electrical or timing behavior.
-ACIA hardware qualification remains pending.
+**ACIA hardware qualification is partial.** On 2026-12-18, board 2205
+passed initial C3 console input/output checks and standalone RAM streaming
+tests. A separate RAM serial utility also passed simultaneous input/output
+at 4800, 7200, 9600, 19200 and 115200 baud, restoring the Foundation console
+to 9600 baud on exit. These utility tests use their own register driver;
+they do not qualify all direct Foundation ABI calls. Other boards, broader
+C2/C3 coverage and dedicated direct ACIA ABI qualification remain pending.
+The earlier physical-board testing above did not qualify ACIA.
 
 **RAM migrator:** CPU-model tested. Physical factory migration and launch
 of a preserved WDCMONv2 copy still await hardware qualification.
@@ -109,8 +112,8 @@ without a usable boot record, B3F defaults to recovery. Enter redisplays `B3F>`.
 | `J0` / `J1` / `J2` | Follow the B0 / B1 / B2 reset vector |
 | `RTCC PROBE` | Read EDU RTC oscillator and power-fail status |
 
-ACIA (`C2` / `C3`) is hardware-unvalidated; use USB/FT245 for the
-hardware-tested console path.
+ACIA (`C2` / `C3`) has limited hardware qualification as described above;
+use USB/FT245 for the established recovery path.
 
 For uploads, wait for `SEND BIN`, then send raw data. The range is
 **`$0200-$64FF`**; execution starts after about three seconds of silence.
